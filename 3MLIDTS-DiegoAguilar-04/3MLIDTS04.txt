@@ -1,0 +1,14 @@
+Nombre: asa
+Apellidos: sas
+Edad: sa anos
+Estatura: sas
+Telefono: asa
+Genero: Hombre
+
+Nombre: Diego
+Apellidos: Garcia
+Edad: 20 anos
+Estatura: 1.90
+Telefono: 961332
+Genero: Hombre
+
